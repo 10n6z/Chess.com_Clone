@@ -1,0 +1,56 @@
+Chess Game Instructions
+Game Rules
+This program implements a simplified version of chess with the following rules:
+
+Two players (black and white) make moves in turns with their own pieces.
+The game is won by capturing the opponent's king (rather than checkmate as in standard chess).
+All standard chess piece movements are implemented:
+
+Pawns move one square forward (or two on their first move) and capture diagonally.
+Knights move in an L-shape (two squares in one direction and one square perpendicular).
+Bishops move diagonally any number of squares.
+Rooks move horizontally or vertically any number of squares.
+Queens move in any direction (combining Bishop and Rook movements).
+Kings move one square in any direction.
+
+The game doesn't implement special moves like castling or en passant.
+The game cannot end in a draw.
+
+How to Use the Program
+
+Starting the Game:
+
+When you launch the program, a new chess game is automatically started with white going first.
+The chess board is displayed with white pieces at the bottom and black pieces at the top.
+
+
+Making Moves:
+
+Click on one of your pieces to select it. The selected piece will be highlighted with a yellow border.
+Valid moves for the selected piece will be highlighted with a red border.
+Click on one of the highlighted squares to move the piece to that position.
+If you click on another of your pieces, that piece will become the new selected piece.
+If you click elsewhere on the board (not on a valid move), the selection will be cleared.
+
+
+Game Information:
+
+Below the chess board, an information label displays whose turn it is or who has won the game.
+The label shows "White's turn" or "Black's turn" during the game.
+When the game ends, the label shows "White won!" or "Black won!".
+
+
+Controls:
+
+"Restart" button: Starts a new game with white going first.
+"Quit" button: Closes the application.
+
+
+Implemented Functionality:
+
+Complete chess game logic with proper piece movement rules for all pieces.
+Visual representation of the chess board using the provided images.
+Interactive gameplay with piece selection and move highlighting.
+Game state tracking and display (whose turn, who won).
+Ability to restart the game.
+Proper handling of pawn promotion.
